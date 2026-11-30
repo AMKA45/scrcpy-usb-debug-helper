@@ -4,7 +4,11 @@ An [AutoHotkey v2](https://www.autohotkey.com/) script that enables **Developer 
 
 Useful when the phone's screen is broken or unreadable, and you can only send mouse and keyboard input from your PC.
 
-![Hotkey flow](docs/flow.svg)
+![Demo](demo.gif)
+
+*Animated illustration of the flow (not a screen recording).*
+
+![Hotkey flow](flow.svg)
 
 ## How it works
 
